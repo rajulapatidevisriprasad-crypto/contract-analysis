@@ -1,0 +1,75 @@
+2026-07-15 07:28:02 | INFO     | __main__ | ======================================================================
+2026-07-15 07:28:02 | INFO     | __main__ | Legal Contract Analyzer — starting run
+2026-07-15 07:28:02 | INFO     | __main__ | Raw contracts directory: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 07:28:02 | INFO     | __main__ | Device: cpu
+2026-07-15 07:28:02 | INFO     | __main__ | Fresh run (ignore checkpoint): False
+2026-07-15 07:28:02 | INFO     | __main__ | ======================================================================
+2026-07-15 07:28:02 | INFO     | src.checkpoint_manager | No existing checkpoint found at C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json. Starting fresh.
+2026-07-15 07:28:02 | INFO     | src.pdf_extractor | Discovered 0 PDF file(s) in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 07:28:02 | WARNING  | src.pipeline | No PDF files found in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw. Add CUAD contract PDFs there and re-run.
+2026-07-15 07:28:02 | WARNING  | __main__ | No contracts were processed. Place PDF files in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw and re-run.
+2026-07-15 07:57:08 | INFO     | __main__ | ======================================================================
+2026-07-15 07:57:08 | INFO     | __main__ | Legal Contract Analyzer — starting run
+2026-07-15 07:57:08 | INFO     | __main__ | Raw contracts directory: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 07:57:08 | INFO     | __main__ | Device: cpu
+2026-07-15 07:57:08 | INFO     | __main__ | Fresh run (ignore checkpoint): True
+2026-07-15 07:57:08 | INFO     | __main__ | ======================================================================
+2026-07-15 07:57:08 | INFO     | src.checkpoint_manager | No existing checkpoint found at C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json. Starting fresh.
+2026-07-15 07:57:08 | INFO     | src.checkpoint_manager | Checkpoint cleared: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json
+2026-07-15 07:57:08 | INFO     | src.pdf_extractor | Discovered 50 PDF file(s) in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 07:57:08 | INFO     | src.clause_detector | Loading Legal-BERT model 'nlpaueb/legal-bert-base-uncased' on device 'cpu'...
+2026-07-15 08:03:12 | INFO     | src.clause_detector | Legal-BERT model loaded successfully.
+2026-07-15 08:03:27 | INFO     | src.summarizer | Loading summarization model 'sshleifer/distilbart-cnn-12-6' on device 'cpu'...
+2026-07-15 08:03:57 | ERROR    | src.pipeline | Summarization failed for '2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement': [Errno 28] No space left on device
+2026-07-15 10:16:00 | INFO     | __main__ | ======================================================================
+2026-07-15 10:16:00 | INFO     | __main__ | Legal Contract Analyzer — starting run
+2026-07-15 10:16:00 | INFO     | __main__ | Raw contracts directory: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 10:16:00 | INFO     | __main__ | Device: cpu
+2026-07-15 10:16:00 | INFO     | __main__ | Fresh run (ignore checkpoint): True
+2026-07-15 10:16:00 | INFO     | __main__ | ======================================================================
+2026-07-15 10:16:00 | INFO     | src.checkpoint_manager | No existing checkpoint found at C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json. Starting fresh.
+2026-07-15 10:16:00 | INFO     | src.checkpoint_manager | Checkpoint cleared: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json
+2026-07-15 10:16:00 | INFO     | src.pdf_extractor | Discovered 50 PDF file(s) in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 10:16:00 | INFO     | src.clause_detector | Loading Legal-BERT model 'nlpaueb/legal-bert-base-uncased' on device 'cpu'...
+2026-07-15 10:16:04 | INFO     | src.clause_detector | Legal-BERT model loaded successfully.
+2026-07-15 10:16:13 | INFO     | src.summarizer | Loading summarization model 'sshleifer/distilbart-cnn-12-6' on device 'cpu'...
+2026-07-15 10:26:40 | ERROR    | src.pipeline | Summarization failed for '2ThemartComInc_19990826_10-12G_EX-10.10_6700288_EX-10.10_Co-Branding Agreement_ Agency Agreement': [Errno 28] No space left on device
+2026-07-15 10:48:29 | INFO     | __main__ | ======================================================================
+2026-07-15 10:48:29 | INFO     | __main__ | Legal Contract Analyzer — starting run
+2026-07-15 10:48:29 | INFO     | __main__ | Raw contracts directory: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 10:48:29 | INFO     | __main__ | Device: cpu
+2026-07-15 10:48:29 | INFO     | __main__ | Fresh run (ignore checkpoint): True
+2026-07-15 10:48:29 | INFO     | __main__ | ======================================================================
+2026-07-15 10:48:29 | INFO     | src.checkpoint_manager | Loaded checkpoint with 1 previously processed contract(s) from C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json
+2026-07-15 10:48:29 | INFO     | src.checkpoint_manager | Checkpoint cleared: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json
+2026-07-15 10:48:29 | INFO     | src.pdf_extractor | Discovered 50 PDF file(s) in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 10:48:29 | INFO     | src.clause_detector | Loading Legal-BERT model 'nlpaueb/legal-bert-base-uncased' on device 'cpu'...
+2026-07-15 10:54:41 | INFO     | src.clause_detector | Legal-BERT model loaded successfully.
+2026-07-15 10:54:54 | INFO     | src.summarizer | Loading summarization model 'sshleifer/distilbart-cnn-12-6' on device 'cpu'...
+2026-07-15 11:17:37 | INFO     | src.summarizer | Summarization model loaded successfully.
+2026-07-15 11:40:44 | INFO     | __main__ | ======================================================================
+2026-07-15 11:40:44 | INFO     | __main__ | Legal Contract Analyzer — starting run
+2026-07-15 11:40:44 | INFO     | __main__ | Raw contracts directory: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 11:40:44 | INFO     | __main__ | Device: cpu
+2026-07-15 11:40:44 | INFO     | __main__ | Fresh run (ignore checkpoint): True
+2026-07-15 11:40:44 | INFO     | __main__ | ======================================================================
+2026-07-15 11:40:44 | INFO     | src.checkpoint_manager | Loaded checkpoint with 1 previously processed contract(s) from C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json
+2026-07-15 11:40:44 | INFO     | src.checkpoint_manager | Checkpoint cleared: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json
+2026-07-15 11:40:44 | INFO     | src.pdf_extractor | Discovered 50 PDF file(s) in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 11:40:44 | INFO     | src.pipeline | Pipeline run complete. Total contracts in checkpoint: 0
+2026-07-15 11:40:44 | WARNING  | __main__ | No contracts were processed. Place PDF files in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw and re-run.
+2026-07-15 11:45:27 | INFO     | __main__ | ======================================================================
+2026-07-15 11:45:27 | INFO     | __main__ | Legal Contract Analyzer — starting run
+2026-07-15 11:45:27 | INFO     | __main__ | Raw contracts directory: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 11:45:27 | INFO     | __main__ | Device: cpu
+2026-07-15 11:45:27 | INFO     | __main__ | Fresh run (ignore checkpoint): True
+2026-07-15 11:45:27 | INFO     | __main__ | ======================================================================
+2026-07-15 11:45:27 | INFO     | src.checkpoint_manager | No existing checkpoint found at C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json. Starting fresh.
+2026-07-15 11:45:27 | INFO     | src.checkpoint_manager | Checkpoint cleared: C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\processed\checkpoint.json
+2026-07-15 11:45:27 | INFO     | src.pdf_extractor | Discovered 50 PDF file(s) in C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\raw
+2026-07-15 11:45:27 | INFO     | src.clause_detector | Loading Legal-BERT model 'nlpaueb/legal-bert-base-uncased' on device 'cpu'...
+2026-07-15 11:45:29 | INFO     | src.clause_detector | Legal-BERT model loaded successfully.
+2026-07-15 11:45:49 | INFO     | src.summarizer | Loading summarization model 'sshleifer/distilbart-cnn-12-6' on device 'cpu'...
+2026-07-15 11:45:54 | INFO     | src.summarizer | Summarization model loaded successfully.
+2026-07-15 11:48:22 | INFO     | src.pipeline | Wrote CSV results to C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\outputs\results.csv (1 rows)
+2026-07-15 11:48:22 | INFO     | src.pipeline | Wrote JSON results to C:\Users\rajul\Downloads\contract-analysis (2)\contract-analysis\data\outputs\results.json (1 records)
